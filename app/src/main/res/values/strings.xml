@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ثبات</string>
+    <string name="tagline">برنامجك اليومي لبناء عادة أفضل</string>
+
+    <string name="streak_label_days">يوم متتالي</string>
+    <string name="btn_mark_today">أنجزت اليوم</string>
+    <string name="btn_reset_streak">إعادة ضبط السلسلة</string>
+    <string name="reset_confirm_title">إعادة الضبط</string>
+    <string name="reset_confirm_message">سيتم تصفير عدّاد الأيام المتتالية. هل تريد المتابعة؟</string>
+    <string name="cancel">إلغاء</string>
+    <string name="confirm">تأكيد</string>
+
+    <string name="section_program">البرنامج اليومي</string>
+    <string name="section_tools">أدوات اللحظة الصعبة</string>
+    <string name="day_format">اليوم %1$d</string>
+    <string name="day_done">تم</string>
+
+    <string name="tool_breathing_title">تمرين تنفّس 4-7-8</string>
+    <string name="tool_breathing_desc">شهيق ٤ ثوانٍ، حبس ٧ ثوانٍ، زفير ٨ ثوانٍ. كرّرها أربع مرات عند الشعور بإلحاح اللحظة.</string>
+    <string name="tool_delay_title">قاعدة الدقائق العشر</string>
+    <string name="tool_delay_desc">أجّل القرار عشر دقائق وابتعد عن المكان أو الجهاز الذي أثار الرغبة، ثم أعد التقييم.</string>
+    <string name="tool_note_title">سجل الدافع</string>
+    <string name="tool_note_desc">اكتب بجملة واحدة ما الذي أثار الرغبة الآن، ليصبح النمط أوضح لك مع الوقت.</string>
+
+    <string name="reminder_channel_name">تذكير يومي</string>
+    <string name="reminder_title">وقت المتابعة اليومية</string>
+    <string name="reminder_text">افتح ثبات وسجّل إنجاز اليوم قبل أن ينتهي.</string>
+
+    <string-array name="daily_program">
+        <item>حدّد سببك الشخصي لبدء هذا التغيير واكتبه في مكان تراه يوميًا.</item>
+        <item>احذف أو أخفِ أحد المحفزات الرقمية التي تسبق الرغبة عادة.</item>
+        <item>اختر وقتًا ثابتًا في اليوم لمراجعة تقدّمك، صباحًا أو مساءً.</item>
+        <item>مارس تمرين التنفّس 4-7-8 مرة واحدة على الأقل اليوم، حتى دون رغبة ملحّة.</item>
+        <item>استبدل خمس دقائق فراغ معتاد بنشاط بديل قصير: مشي أو قراءة.</item>
+        <item>شارك هدفك مع شخص واحد تثق به لزيادة المساءلة.</item>
+        <item>راجع سجل الدوافع من الأيام الماضية وابحث عن نمط زمني متكرر.</item>
+        <item>نظّف مساحة عملك أو غرفتك كخطوة رمزية لبداية مرحلة جديدة.</item>
+        <item>اضبط تذكير يومي ثابت داخل التطبيق إن لم تفعل بعد.</item>
+        <item>اكتب ثلاثة مكاسب صغيرة حصلت عليها منذ بداية الأسبوع.</item>
+        <item>جرّب قاعدة الدقائق العشر في أول موقف إلحاح يواجهك اليوم.</item>
+        <item>خصص عشر دقائق نشاط بدني خفيف، حتى لو كان تمدداً بسيطاً.</item>
+        <item>حدد موقفاً واحداً متوقعاً غداً قد يشكّل خطراً، وجهّز رد فعل مسبق له.</item>
+        <item>تواصل مع الشخص الذي أخبرته بهدفك وأطلعه على تقدّمك.</item>
+        <item>اكتب رسالة قصيرة لنفسك تقرأها في لحظة الضعف القادمة.</item>
+        <item>راجع منتصف البرنامج: ما الذي تغيّر فعلاً منذ اليوم الأول؟</item>
+        <item>جرّب نشاطاً جديداً لم تمارسه هذا الأسبوع كمكافأة لنفسك.</item>
+        <item>قلّل وقت استخدام جهازك قبل النوم بثلاثين دقيقة الليلة.</item>
+        <item>اكتب أكبر تحدٍّ واجهته حتى الآن وكيف تجاوزته.</item>
+        <item>خطط ليوم الغد بثلاث مهام صغيرة تبعدك عن وقت الفراغ غير المنظم.</item>
+        <item>اكتب خطة متابعة شخصية لما بعد انتهاء هذا البرنامج.</item>
+    </string-array>
+</resources>

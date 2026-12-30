@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="thabat_primary">#3E8F86</color>
+    <color name="thabat_primary_dark">#0B3934</color>
+    <color name="thabat_accent">#D8B55A</color>
+    <color name="thabat_background">#14191A</color>
+    <color name="thabat_surface">#1E2628</color>
+    <color name="thabat_text_primary">#EDEFEE</color>
+    <color name="thabat_text_secondary">#A6B0AD</color>
+    <color name="thabat_success">#66BB6A</color>
+    <color name="thabat_danger">#E57373</color>
+    <color name="thabat_divider">#2C3537</color>
+</resources>

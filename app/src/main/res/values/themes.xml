@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Thabat" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/thabat_primary</item>
+        <item name="colorPrimaryDark">@color/thabat_primary_dark</item>
+        <item name="colorAccent">@color/thabat_accent</item>
+        <item name="android:windowBackground">@color/thabat_background</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/thabat_primary_dark</item>
+    </style>
+</resources>

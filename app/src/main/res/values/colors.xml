@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Original palette for Thabat: deep teal + warm gold, not derived from any third-party app. -->
+    <color name="thabat_primary">#10514B</color>
+    <color name="thabat_primary_dark">#0B3934</color>
+    <color name="thabat_accent">#C9A33B</color>
+    <color name="thabat_background">#F7F5EF</color>
+    <color name="thabat_surface">#FFFFFF</color>
+    <color name="thabat_text_primary">#1C2422</color>
+    <color name="thabat_text_secondary">#5B6764</color>
+    <color name="thabat_success">#2E7D32</color>
+    <color name="thabat_danger">#B3261E</color>
+    <color name="thabat_divider">#E3E0D6</color>
+</resources>
